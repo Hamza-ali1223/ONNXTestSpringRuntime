@@ -36,7 +36,7 @@ src/main/java/.../controller/PredictController.java
 This exposes the REST API endpoint and returns JSON.
 
 If you want the full detailed explanation of every concept and every step from training -> export -> inference, look at:
-![GuideToONNXInferenceonJava.md]
+![Guide to Inference on Java](GuideToONNXInferenceonJava.md)
 That file contains the full guide and the “why” behind everything.
 
 This README is only meant to tell you what is going on and how to run it.
@@ -136,4 +136,4 @@ Replace the Iris model with your own:
 - Make sure you know the input tensor name, shape, dtype
 - Update IrisOnnxService to match the new contract
 
-Read GuideToONNXInferenceonJava.md for the full guide.
+Read ![Guide to Inference on Java](GuideToONNXInferenceonJava.md) for the full guide.
